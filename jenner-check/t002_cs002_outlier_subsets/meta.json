@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cs002_outlier_subsets",
+  "source_file": "CS002.sas",
+  "source_blob_sha": "9124505e8d4e52fe2b1e4edd80ef5bd25a858d68",
+  "source_commit": "79419df117102b563d1405ac0e6e3c5f1d143085",
+  "notes": "Full CS002.sas pipeline: merges four mock clinical tables (adverse events, two demographic sources, medical history) by patid, then runs nine outlier/flag DATA-step branches (duplicate patids, BMI/age range exclusions, birthdt-after-visit_date, invalid gender, decimal reformatting, AE end-before-start, overlapping AE rows, implausible vitals, pre-screening visits). PROC EXPORT calls (writing a shared safety-report.xls) replaced with PROC PRINT of each flagged subset so every branch is visible in the listing."
+}

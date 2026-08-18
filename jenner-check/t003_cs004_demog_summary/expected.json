@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T16:32:36Z",
+  "_captured_run_id": "r_e573bcde2db949a8a7681ea43868a379",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote newdata.demog (12 rows, 3 columns).",
+    "NOTE: PROC REPORT output 13 observations with 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

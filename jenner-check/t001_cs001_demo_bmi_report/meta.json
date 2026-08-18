@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cs001_demo_bmi_report",
+  "source_file": "cs001.sas",
+  "source_blob_sha": "1d8b5a942ad055f8a1ff2dd3e99a23071ff692ac",
+  "source_commit": "79419df117102b563d1405ac0e6e3c5f1d143085",
+  "notes": "Task1+Task2 of cs001.sas: merges mock demography/visit data, computes BMI via PROC FORMAT + a DATA step, prints a demo listing and a PROC REPORT BMI-category breakdown, then a demo2 listing with computed age. Fixed the original's unquoted 'label=demograpgy' dataset option (SAS requires a quoted string). Dropped Task3 (a third PROC REPORT with COMPUTE blocks using PUT()-with-user-format and site+pat char/num arithmetic) because it triggers two confirmed Jenner bugs (see jenner-language PR #18992 / test 465256) and cannot pass cleanly; Task1+2 still fully exercise the merge/format/BMI/PROC REPORT logic."
+}

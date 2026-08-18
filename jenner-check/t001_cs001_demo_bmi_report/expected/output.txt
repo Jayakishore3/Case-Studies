@@ -1,0 +1,25 @@
+
+Subject  Gender    bmi
+-------  ------  -----
+    101    Male  25.09
+    102  Female  24.03
+    103    Male  27.26
+    104  Female  24.21
+    105    Male  28.48
+
+                                                                                                          BMI-range[BMI(lb
+category                                                                                                      in^2)*703.1]
+obese                                                                                                                25.09
+overweight                                                                                                           24.03
+obese                                                                                                                27.26
+overweight                                                                                                           24.21
+obese                                                                                                                28.48
+
+age     sex  location
+---  ------  --------
+ 45    Male  S001
+ 40  Female  S001
+ 30    Male  S002
+ 32  Female  S002
+ 55    Male  S003
+

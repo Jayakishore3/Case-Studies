@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_cs009_ae_summary",
+  "source_file": "CS009.sas",
+  "source_blob_sha": "e732dc634c83e69f6220c774ce3402fcdafdd49f",
+  "source_commit": "79419df117102b563d1405ac0e6e3c5f1d143085",
+  "notes": "Full CS009.sas AE incidence-table pipeline over 8 mock adverse-event records across 3 treatment arms: subject-level incidence (PROC FREQ + PROC TRANSPOSE), SOC-level incidence, and PT-within-SOC incidence, each transposed to a by-treatment-arm wide layout, then merged into a single SOC/PT display table with per-arm counts. Fixed a genuine latent bug in the original script itself (not a Jenner defect): 'data raw.f1; set raw.merg; by aebodsys1;' assumed raw.merg was already sorted by the just-computed aebodsys1 column, which it never was -- added the PROC SORT by aebodsys1 the author's own logic clearly required (real SAS 9.4 would likewise raise 'ERROR: BY variables are not properly sorted' without it)."
+}

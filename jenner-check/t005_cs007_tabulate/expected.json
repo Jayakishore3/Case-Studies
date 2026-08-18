@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T16:33:44Z",
+  "_captured_run_id": "r_2bd437420dea49dc8c146b2d0b638620",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote rawdata.trt (6 rows, 4 columns).",
+    "NOTE: Wrote rawdata.trt2 (6 rows, 5 columns).",
+    "NOTE: FORMAT visit_fmt defined (7 ranges)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

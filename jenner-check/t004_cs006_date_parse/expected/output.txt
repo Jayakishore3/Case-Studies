@@ -1,0 +1,8 @@
+
+gender   name  subjectid  site  startdate    enddate  birthdate  initial  age  days  months  years  weight
+------  -----  ---------  ----  ---------  ---------  ---------  -------  ---  ----  ------  -----  ------
+Female  Alice        201  S001  15JAN2023  01FEB2023  15MAR1980  AL       -43    17       1      0    69.7
+Male    Bob          202  S001  01JUL2023  15FEB2023  01JUN1975  BO       -48  -136      -5      0      82
+Female  Cara         203  S002  20MAR2023  10MAR2023  11JAN1990  CA       -33   -10       0      0    53.3
+Male    Dan          204  S002  30SEP2023          .  01JAN1988  DA       -35     .       .      .    90.2
+

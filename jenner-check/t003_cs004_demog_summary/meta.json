@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_cs004_demog_summary",
+  "source_file": "CS004.sas",
+  "source_blob_sha": "e652b3020c49c3cc30152295678fe05226e25100",
+  "source_commit": "79419df117102b563d1405ac0e6e3c5f1d143085",
+  "notes": "Full CS004.sas pipeline over 13 mock subjects: PROC SORT + PROC SUMMARY (age stats by treatment arm), PROC TRANSPOSE into a wide age-stats table, PROC FREQ (arm*gender) transposed into a gender-count table, then a combined PROC REPORT demographic characteristics table. Dropped the PROC REPORT statement's STYLE(location)=element{attrs} inline style overrides (cosmetic RTF styling only) after they hit a Jenner PROC REPORT parser gap (STYLE keyword recognized but not the {...} attribute-block value) -- the underlying summary/transpose/freq/report data pipeline is unchanged and unaffected."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_cs007_tabulate",
+  "source_file": "CS007.sas",
+  "source_blob_sha": "3f66542854fb91373bb32856672b8f198daf983d",
+  "source_commit": "79419df117102b563d1405ac0e6e3c5f1d143085",
+  "notes": "First half of CS007.sas (the primary trt/trt2 tables; the script's own duplicate 'adhoc' block re-running the same six PROC TABULATE calls against a copied dataset was dropped as redundant for a bundle). Exercises seven distinct PROC TABULATE table statements over mock lab/drug/visit and treatment/sex/site data: N/MEAN by lab, a multi-stat (N SUM MEAN MAX MIN STD) crosstab with a user format, and PCTN/PCTSUM/ROWPCTN/ROWPCTSUM/nested-site examples. Fixed the original's unquoted 'label lab=Lab_Group' and 'label drug=drug1' LABEL statements (need quoted string values per SAS 9.4 syntax)."
+}

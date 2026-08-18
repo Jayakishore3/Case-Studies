@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_cs008_report_group_across",
+  "source_file": "CS008.sas",
+  "source_blob_sha": "a38b802395a36ec31bcb6986123a3527f8e6dcc6",
+  "source_commit": "79419df117102b563d1405ac0e6e3c5f1d143085",
+  "notes": "Full CS008.sas: three PROC REPORT calls over mock medication data (lab/drug/sub) -- a GROUP+ACROSS+ANALYSIS SUM summary with BREAK/RBREAK summarize lines, a drug*sub crosstab with a COMPUTE AFTER footnote, and the same crosstab with both COMPUTE BEFORE and COMPUTE AFTER footnote text. Unchanged from the original except for the mock rawdata.trtmentr source and dropping the ODS RTF destination in favor of listing output."
+}

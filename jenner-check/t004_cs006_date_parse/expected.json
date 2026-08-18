@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T16:32:55Z",
+  "_captured_run_id": "r_84ef2df73e084331b01be35966cc9e1d",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote SL_new (4 rows, 9 columns).",
+    "NOTE: Wrote SL_1 (4 rows, 13 columns).",
+    "NOTE: Wrote SL (4 rows, 13 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable HEIGHT in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

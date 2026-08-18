@@ -1,0 +1,185 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA new
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote new (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library RAW assigned path=/tmp/work/r_a947748aaa244c98be8c0c734ccc4803/work/5653e1e4-f91b-4f89-8f65-e64ef3b6b1b5.
+NOTE: DATA raw.new
+
+
+NOTE: Read 8 rows from new.
+NOTE: Wrote raw.new (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw.new1
+
+
+NOTE: Read 7 rows from raw.new.
+NOTE: Wrote raw.new1 (7 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw.new1
+
+NOTE: Read 7 rows from raw.new1.
+NOTE: Wrote raw.unique (7 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=raw.new1
+
+NOTE: 1 duplicate observations were deleted.
+NOTE: Read 7 rows from raw.new1.
+NOTE: Wrote raw.FIRST01 (6 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset raw.freq has 3 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA raw.FREQ1
+
+
+NOTE: Read 3 rows from raw.freq.
+NOTE: Wrote raw.FREQ1 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=raw.FREQ1
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/r_a947748aaa244c98be8c0c734ccc4803/work/5653e1e4-f91b-4f89-8f65-e64ef3b6b1b5/freq2.avro.
+NOTE: PROC SORT data=raw.new1
+
+NOTE: Read 7 rows from raw.new1.
+NOTE: Wrote raw.SECOND01 (7 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset raw.FREQ_BODSYS has 6 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA raw.FREQ_BODSYS1
+
+
+NOTE: Read 6 rows from raw.FREQ_BODSYS.
+NOTE: Wrote raw.FREQ_BODSYS1 (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw.FREQ_BODSYS1
+
+NOTE: Read 6 rows from raw.FREQ_BODSYS1.
+NOTE: Wrote raw.FREQ_BODSYS1 (6 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=raw.FREQ_BODSYS1
+
+NOTE: Created 3 rows.
+NOTE: Output written to /tmp/work/r_a947748aaa244c98be8c0c734ccc4803/work/5653e1e4-f91b-4f89-8f65-e64ef3b6b1b5/freq_bodsys2.avro.
+NOTE: DATA raw.final1
+
+
+NOTE: Read 6 rows from raw.FREQ_BODSYS1.
+NOTE: Wrote raw.final1 (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw.new1
+
+NOTE: Read 7 rows from raw.new1.
+NOTE: Wrote raw.THIRD01 (7 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset raw.FREQ_DECOD has 7 observations and 5 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA raw.FREQ_DECOD1
+
+
+NOTE: Read 7 rows from raw.FREQ_DECOD.
+NOTE: Wrote raw.FREQ_DECOD1 (7 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw.FREQ_DECOD1
+
+NOTE: Read 7 rows from raw.FREQ_DECOD1.
+NOTE: Wrote raw.FREQ_DECOD1 (7 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=raw.FREQ_DECOD1
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_a947748aaa244c98be8c0c734ccc4803/work/5653e1e4-f91b-4f89-8f65-e64ef3b6b1b5/freq_decod2.avro.
+NOTE: PROC SORT data=raw.FREQ_BODSYS1
+
+NOTE: Read 6 rows from raw.FREQ_BODSYS1.
+NOTE: Wrote raw.FREQ_BODSYS1 (6 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=raw.FREQ_DECOD1
+
+NOTE: Read 7 rows from raw.FREQ_DECOD1.
+NOTE: Wrote raw.FREQ_DECOD1 (7 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: Stream 1 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: DATA raw.merg
+
+
+NOTE: Read 6 rows from raw.FREQ_BODSYS1.
+NOTE: Read 7 rows from raw.FREQ_DECOD1.
+NOTE: Wrote raw.merg (13 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw.merg
+
+NOTE: Read 13 rows from raw.merg.
+NOTE: Wrote raw.merg (13 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA raw.f1
+
+
+NOTE: Read 13 rows from raw.merg.
+NOTE: Wrote raw.f1 (13 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=raw.F1
+
+NOTE: Read 13 rows from raw.F1.
+NOTE: Wrote raw.F2 (13 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=raw.F2
+
+NOTE: Created 13 rows.
+NOTE: Output written to /tmp/work/r_a947748aaa244c98be8c0c734ccc4803/work/5653e1e4-f91b-4f89-8f65-e64ef3b6b1b5/f3.avro.
+NOTE: DATA raw.F4
+
+
+NOTE: Read 13 rows from raw.F3.
+NOTE: Wrote raw.F4 (13 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library OUTPUT assigned path=/tmp/work/r_a947748aaa244c98be8c0c734ccc4803/work/5653e1e4-f91b-4f89-8f65-e64ef3b6b1b5.
+NOTE: PROC SORT data=raw.freq2
+
+NOTE: Read 1 rows from raw.freq2.
+NOTE: Wrote raw.freq2 (1 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=raw.f4
+
+NOTE: Read 13 rows from raw.f4.
+NOTE: Wrote output.ae (13 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA output.ae
+
+
+NOTE: Read 1 rows from raw.Freq2.
+NOTE: Read 13 rows from raw.F4.
+NOTE: Wrote output.ae (14 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=output.ae
+
+NOTE: PROC PRINT completed: 14 observations printed, 7 variables
