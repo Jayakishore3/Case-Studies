@@ -1,0 +1,82 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA graphics
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote graphics (5 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bmid
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote bmid (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=graphics
+
+NOTE: Read 5 rows from graphics.
+NOTE: Wrote graphics (5 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=bmid
+
+NOTE: Read 5 rows from bmid.
+NOTE: Wrote bmid (5 rows, 1 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA demographics
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 5 rows from graphics.
+NOTE: Read 5 rows from bmid.
+NOTE: Wrote demographics (5 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT gender defined (2 ranges).
+NOTE: Library RESULT assigned path=/tmp/work/r_d8a16424d0ed48b499cdd411d223645b/work/2d3dc9ff-8f46-4378-ab30-bae077e6ca87.
+NOTE: DATA result.demo
+
+
+NOTE: Read 5 rows from demographics.
+NOTE: Wrote result.demo (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=result.demo
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: DATA bmi_report
+
+
+NOTE: Read 5 rows from result.demo.
+NOTE: Wrote bmi_report (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REPORT data=bmi_report
+
+NOTE: PROC REPORT output 5 observations with 2 variables.
+
+NOTE: Read 5 rows from bmi_report.
+NOTE: Wrote (console) (5 rows, 2 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA result.demo2
+
+
+NOTE: Read 5 rows from demographics.
+NOTE: Wrote result.demo2 (5 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=result.demo2
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

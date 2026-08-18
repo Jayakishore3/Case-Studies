@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T16:34:07Z",
+  "_captured_run_id": "r_7bff41733c384f858632f2b460aaa286",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote rawdata.trtmentr (6 rows, 3 columns).",
+    "NOTE: PROC REPORT output 7 observations with 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

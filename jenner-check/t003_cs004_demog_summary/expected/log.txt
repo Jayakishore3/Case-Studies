@@ -1,0 +1,105 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA dm
+
+NOTE: Processing inline DATALINES (13 lines)
+
+NOTE: Read 13 rows from DATALINES.
+NOTE: Wrote dm (13 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library NEWDATA assigned path=/tmp/work/r_e573bcde2db949a8a7681ea43868a379/work/06c47f62-3e66-4e94-a8ce-1950105bf56e.
+NOTE: PROC SORT data=dm
+
+NOTE: Read 13 rows from dm.
+NOTE: Wrote newdata.dm (13 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset one has 2 observations and 9 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA two
+
+
+NOTE: Read 2 rows from one.
+NOTE: Wrote two (2 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=two
+
+NOTE: Created 8 rows.
+NOTE: Output written to /tmp/work/r_e573bcde2db949a8a7681ea43868a379/work/06c47f62-3e66-4e94-a8ce-1950105bf56e/result.avro.
+NOTE: DATA age1
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote age1 (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA result1
+
+
+NOTE: Read 1 rows from age1.
+NOTE: Read 8 rows from result.
+NOTE: Wrote result1 (9 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset aaa has 4 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA bbb
+
+
+NOTE: Read 4 rows from aaa.
+NOTE: Wrote bbb (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=bbb
+
+NOTE: Read 4 rows from bbb.
+NOTE: Wrote bbb (4 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=bbb
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/r_e573bcde2db949a8a7681ea43868a379/work/06c47f62-3e66-4e94-a8ce-1950105bf56e/resultg.avro.
+NOTE: DATA gender
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote gender (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resultg1
+
+
+NOTE: Read 1 rows from gender.
+NOTE: Read 2 rows from resultg.
+NOTE: Wrote resultg1 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA newdata.demog
+
+
+NOTE: Read 9 rows from result1.
+NOTE: Read 3 rows from resultg1.
+NOTE: Wrote newdata.demog (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REPORT data=newdata.demog
+
+NOTE: PROC REPORT output 13 observations with 3 variables.
+
+NOTE: Read 12 rows from newdata.demog.
+NOTE: Wrote (console) (13 rows, 3 columns).
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

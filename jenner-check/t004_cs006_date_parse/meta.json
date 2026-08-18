@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cs006_date_parse",
+  "source_file": "CS006.sas",
+  "source_blob_sha": "e732dc634c83e69f6220c774ce3402fcdafdd49f",
+  "source_commit": "79419df117102b563d1405ac0e6e3c5f1d143085",
+  "notes": "Full CS006.sas Tasks 1-4 over 4 mock subjects with deliberately messy birthdate/startdate strings (some fields literally 'unk', mixed '/' and ':' delimiters, a 'null:null:null' end-date) -- exactly the shape the original's scan()/mdy() cleanup logic exists to handle. Exercises the subject-level merge, the date-reconstruction DATA step, age/duration calculations, and sex normalization. Fixed the original's unquoted 'label=Subject level' dataset option (needs a quoted string per SAS 9.4 syntax). The runtime WARNING about HEIGHT being unreferenced in a KEEP/RENAME list is inherited from the original script's own pre-existing quirk (harmless, exit_code=1) -- not something adapted away, since it's their own DROP/KEEP-list oversight in Task2."
+}

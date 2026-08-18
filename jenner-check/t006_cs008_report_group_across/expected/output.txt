@@ -1,0 +1,35 @@
+                                                summary medication table
+
+                                                lab       drug      sub
+                                                Aspirin   TabletA    20
+                                                          TabletB    15
+                                                Aspirin              35
+                                                Ibuprofe  TabletA    20
+                                                          TabletB    40
+                                                Ibuprofe             60
+                                                                     95
+                                                summary medication table
+
+                                                   TabletA   TabletB           
+                                         lab            sub       sub       sub
+                                         Aspirin         20        15        12
+                                         Ibuprofe        20        40        20
+
+
+this datat belongs to phase4
+                                                summary medication table
+
+                                                   TabletA   TabletB           
+                                         lab            sub       sub       sub
+
+
+this data belongs to oncology
+
+phase 4 trails
+
+
+                                         Aspirin         20        15        12
+                                         Ibuprofe        20        40        20
+
+
+this datat belongs to phase4

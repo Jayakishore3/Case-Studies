@@ -1,0 +1,77 @@
+                                             demo_dup: duplicate patid rows
+
+
+  Obs  patid  start_date   end_date  weight  height  sex  DIABP  SYSBP    birthdt  visit_date  screen_date
+-----  -----  ----------  ---------  ------  ------  ---  -----  -----  ---------  ----------  -----------
+    1    101   08JAN2023  12JAN2023     165      68  M       80    120  15MAR1975   01FEB2023    20JAN2023
+
+                      bmi_below: patids with 19<bmi<26 excluded (below-normal/edge BMI kept here)
+
+
+  Obs  patid  start_date   end_date  weight  height  sex  DIABP  SYSBP    birthdt  visit_date  screen_date            bmi
+-----  -----  ----------  ---------  ------  ------  ---  -----  -----  ---------  ----------  -----------  -------------
+    1    101   05JAN2023  10JAN2023     165      68  M       80    120  15MAR1975   01FEB2023    20JAN2023  25.0854238754
+    2    101   08JAN2023  12JAN2023     165      68  M       80    120  15MAR1975   01FEB2023    20JAN2023  25.0854238754
+    3    102   03JAN2023  09JAN2023     140      64  F       95     90  22JUL1980   02FEB2023    21JAN2023  24.0283203125
+    4    104   11JAN2023  15JAN2023     150      66  X       82    122  30JAN1988   04FEB2023    23JAN2023  24.2079889807
+
+                           age_range: patids with 40<age<60 excluded (out-of-range kept here)
+
+
+  Obs  patid  start_date   end_date  weight  height  sex  DIABP  SYSBP    birthdt  visit_date  screen_date  age
+-----  -----  ----------  ---------  ------  ------  ---  -----  -----  ---------  ----------  -----------  ---
+    1    101   05JAN2023  10JAN2023     165      68  M       80    120  15MAR1975   01FEB2023    20JAN2023   48
+    2    101   08JAN2023  12JAN2023     165      68  M       80    120  15MAR1975   01FEB2023    20JAN2023   48
+    3    102   03JAN2023  09JAN2023     140      64  F       95     90  22JUL1980   02FEB2023    21JAN2023   43
+    4    105           .          .     210      72  F       76    116  12MAY1965   05FEB2023    24JAN2023   58
+
+                                  dob_grt: birthdt after visit_date (data error flag)
+
+
+No observations in dataset.
+
+                                              gender_invalid: sex not M/F
+
+
+  Obs  patid  start_date   end_date  weight  height  sex  DIABP  SYSBP    birthdt  visit_date  screen_date
+-----  -----  ----------  ---------  ------  ------  ---  -----  -----  ---------  ----------  -----------
+    1    104   11JAN2023  15JAN2023     150      66  X       82    122  30JAN1988   04FEB2023    23JAN2023
+
+                                     decimal: weight/temp reformatted to 1 decimal
+
+
+  Obs  temp  patid  start_date   end_date  weight  height  sex  DIABP  SYSBP    birthdt  visit_date  screen_date
+-----  ----  -----  ----------  ---------  ------  ------  ---  -----  -----  ---------  ----------  -----------
+    1     .    101   05JAN2023  10JAN2023   165.0      68  M       80    120  15MAR1975   01FEB2023    20JAN2023
+    2     .    101   08JAN2023  12JAN2023   165.0      68  M       80    120  15MAR1975   01FEB2023    20JAN2023
+    3     .    102   03JAN2023  09JAN2023   140.0      64  F       95     90  22JUL1980   02FEB2023    21JAN2023
+    4     .    103   20JAN2023  18JAN2023   190.0      70  M       78    118  09NOV1990   03FEB2023    22JAN2023
+    5     .    104   11JAN2023  15JAN2023   150.0      66  X       82    122  30JAN1988   04FEB2023    23JAN2023
+    6     .    105           .          .   210.0      72  F       76    116  12MAY1965   05FEB2023    24JAN2023
+
+                                    stop_before_start: AE end_date before start_date
+
+
+  Obs  patid  start_date   end_date
+-----  -----  ----------  ---------
+    1    103   20JAN2023  18JAN2023
+
+                                          overlap: repeat AE records per patid
+
+
+  Obs  patid  start_date   end_date
+-----  -----  ----------  ---------
+    1    101   08JAN2023  12JAN2023
+
+                                       vitals: DIABP > SYSBP (implausible vitals)
+
+
+  Obs  sex  patid  DIABP  SYSBP  HEIGHT  WEIGHT    birthdt  visit_date  screen_date
+-----  ---  -----  -----  -----  ------  ------  ---------  ----------  -----------
+    1  F      102     95     90      64     140  22JUL1980   02FEB2023    21JAN2023
+
+                                  medicalhstry: visits before screening flagged normal
+
+
+No observations in dataset.
+
